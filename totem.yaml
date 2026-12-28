@@ -12,7 +12,7 @@ layers:
     - {t: K, h: '$$mdi:apple-keyboard-shift$$'}
     - {t: L, h: '$$mdi:apple-keyboard-option$$'}
     - {t: ;, h: '$$mdi:apple-keyboard-control$$'}
-  - ['&ESC_LH', Z, X, C, V, B, N, M, ',', .]
+  - ['$$mdi:keyboard-esc$$', Z, X, C, V, B, N, M, ',', .]
   - - /
     - ''''
     - $$mdi:apple-keyboard-shift$$
@@ -20,13 +20,13 @@ layers:
     - $$mdi:keyboard-space$$
     - {t: '$$mdi:keyboard-return$$', h: Nav}
     - {t: '$$mdi:backspace$$', h: Sym, s: '$$mdi:backspace-reverse-outline$$'}
-    - {t: '$$tabler:terminal$$', h: Fun}
+    - {t: Cmd+Ctl+`, h: Fun}
   Nav:
   - - {type: trans}
     - {t: ◀ tab, s: ⌃ ◀ ws}
     - {t: tab ▶, s: ⌃ ws ▶}
     - unread
-    - notifs
+    - Cmd+Ctl+B
     - $$tabler:arrow-bar-to-left$$
     - $$mdi:transfer-down$$
     - $$mdi:transfer-up$$
@@ -36,7 +36,7 @@ layers:
     - $$mdi:apple-keyboard-option$$
     - $$mdi:apple-keyboard-shift$$
     - $$mdi:apple-keyboard-command$$
-    - select
+    - {t: Select, h: toggle}
     - $$mdi:arrow-left-bold$$
     - $$mdi:arrow-down-bold$$
     - $$mdi:arrow-up-bold$$
@@ -168,45 +168,6 @@ layers:
     - {type: trans}
     - {type: trans}
     - {type: held}
-  LH:
-  - - {type: trans}
-    - Cmd+W
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-  - - $$mdi:apple-keyboard-control$$
-    - $$mdi:apple-keyboard-option$$
-    - $$mdi:apple-keyboard-shift$$
-    - $$mdi:apple-keyboard-command$$
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-  - - {type: trans}
-    - {type: trans}
-    - all
-    - {type: trans}
-    - {type: trans}
-    - {t: '$$mdi:keyboard-return$$', type: enter}
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
-  - - {type: trans}
-    - {type: trans}
-    - $$mdi:keyboard-tab$$
-    - {t: '$$mdi:backspace$$', h: Num}
-    - $$mdi:keyboard-space$$
-    - {type: trans}
-    - {type: trans}
-    - {type: trans}
   Acc:
   - - {type: trans}
     - {type: trans}
@@ -224,7 +185,7 @@ layers:
     - {type: trans}
     - {type: trans}
     - {type: trans}
-    - {type: trans}
+    - {type: held}
     - {type: trans}
     - {type: trans}
     - {type: trans}
@@ -235,7 +196,7 @@ layers:
     - {type: trans}
     - {type: trans}
     - {type: trans}
-    - {type: trans}
+    - {type: held}
     - {type: trans}
     - {type: trans}
   - - {type: trans}
@@ -267,7 +228,7 @@ combos:
 - p: [3, 13]
   k: $$tabler:clipboard-check$$
 - p: [1, 11]
-  k: $$tabler:clipboard-list$$
+  k: '&clip_hist'
 - p: [15, 16]
   k: Cmd+$$mdi:keyboard-space$$
   l: [Base]
@@ -276,10 +237,10 @@ combos:
   l: [Base]
 - p: [4, 14]
   k: $$tabler:arrow-back-up$$
-  l: [Base, LH]
+  l: [Base]
 - p: [25, 14]
   k: $$tabler:arrow-forward-up$$
-  l: [Base, LH]
+  l: [Base]
 - p: [5, 15]
   k: $$tabler:arrow-back-up$$
   l: [Base]
@@ -288,13 +249,13 @@ combos:
   l: [Base]
 - p: [13, 24]
   k: $$tabler:app-window$$
-  l: [Base, LH]
+  l: [Base]
 - p: [11, 22]
   k: $$tabler:device-floppy$$
-  l: [Base, LH]
+  l: [Base]
 - p: [12, 23]
   k: $$tabler:screenshot$$
-  l: [Base, LH]
+  l: [Base]
 - p: [27, 16]
-  k: àèé
+  k: {t: Acc, h: sticky}
   l: [Base]
